@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "title": "Curio — Handcrafted Gifts, Drive-Through Speed",
+    "description": "Premium curated gift boutique. Pull up, choose your package, and drive off with a perfectly wrapped luxury gift in under 3 minutes."
+  },
+  "nav": {
+    "logo": "Curio",
+    "drops": "Curation",
+    "tiers": "Gift Tiers",
+    "corporate": "Enterprise",
+    "howItWorks": "Our Process",
+    "orderCTA": "Drive-Through Order"
+  },
+  "hero": {
+    "badge": "Current Curation Drop",
+    "title": "The Curation",
+    "subtitle": "Signature Spring Release — Only 200 Units Available",
+    "tagline": "Pull up. Select. Drive off with premium luxury.",
+    "orderCTA": "Order From Your Car",
+    "previewCTA": "Explore Curation",
+    "emailPlaceholder": "enter your email address",
+    "emailSubmit": "Get Early Access",
+    "emailSuccess": "✦ You have joined the guest list. We will notify you when the drop goes live.",
+    "scrollText": "Scroll to explore",
+    "days": "Days",
+    "hours": "Hrs",
+    "minutes": "Min",
+    "seconds": "Sec"
+  },
+  "gallery": {
+    "badge": "Available Tiers",
+    "title": "Interact to ",
+    "titleItalic": "reveal contents",
+    "subtitle": "Every box holds a hand-selected collection. Tap any card to discover what lies inside.",
+    "hoverPrompt": "TAP TO EXPLORE",
+    "seeDetails": "View Selection →",
+    "modalClose": "Close",
+    "modalInside": "What's Inside",
+    "modalRibbon": "Ribbon Styling",
+    "modalCTA": "Reserve Curation — {price}",
+    "modalSubtext": "Ready in 3 minutes · Contactless drive-through pickup · No parking required"
+  },
+  "howItWorks": {
+    "badge": "Seamless Gifting in Under 3 Minutes",
+    "title": "How it ",
+    "titleItalic": "works",
+    "step1Title": "Pull Up",
+    "step1Desc": "Drive into our dedicated lane. No parking, no walking, and zero waiting in line.",
+    "step2Title": "Select Package",
+    "step2Desc": "Our concierge confirms your chosen tier, custom greeting card, and ribbon options at your window.",
+    "step3Title": "Depart Elegant",
+    "step3Desc": "Your gift is boxed, tied, and set in your passenger seat before the traffic light changes.",
+    "hoursBadge": "Boutique Hours",
+    "hoursTitle": "Mon–Sat, 9:00 AM – 8:00 PM",
+    "hoursSub": "Sunday collections: 11:00 AM – 5:00 PM (until inventory lasts)",
+    "orderCTA": "Order From Your Car",
+    "viewTiers": "View Gift Tiers"
+  },
+  "testimonials": {
+    "badge": "Client Experiences",
+    "title": "Elevating the art of ",
+    "titleItalic": "spontaneous gifting",
+    "item1": {
+      "quote": "I remembered our anniversary at a red light. Pulled into Curio and was back on the road in under three minutes with a flawlessly wrapped box. She loved it.",
+      "name": "Marcus Chen",
+      "role": "Verified Guest",
+      "tier": "The Signature"
+    },
+    "item2": {
+      "quote": "Ordered forty custom client appreciation boxes directly from my phone. Every box had a custom ribbon and note. They arrived fast, looking like they took weeks to plan.",
+      "name": "Sarah Jenkins",
+      "role": "Director of Operations, Maven Group",
+      "tier": "Enterprise Custom"
+    },
+    "item3": {
+      "quote": "Driving past the boutique on my way to a birthday gathering. Grabbed a ready box that looked infinitely better than any department store wrapping. Truly premium.",
+      "name": "Jordan Kelly",
+      "role": "Creative Lead",
+      "tier": "The Celebration"
+    }
+  },
+  "sticky": {
+    "countText": "Only {count} boxes left in this edition",
+    "countMins": "closes Sunday at 5:00 PM",
+    "browseTiers": "Browse Tiers",
+    "orderCTA": "Order From Your Car →"
+  },
+  "footer": {
+    "copyright": "© 2026 Curio Inc. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "tiers": {
+    "t1": {
+      "name": "The Gesture",
+      "tagline": "Elegant simplicity in under 3 minutes",
+      "contents": ["Single-origin organic dark chocolate", "Hand-stamped linen gift card", "Premium double-satin ribbon", "Acid-free tissue wrap"],
+      "ribbonLabel": "Classic Sage",
+      "imageAlt": "Small elegant slate grey box with sage green ribbon",
+      "badge": "Popular"
+    },
+    "t2": {
+      "name": "The Signature",
+      "tagline": "A perfect impression for any occasion",
+      "contents": ["Hand-poured coconut wax candle", "Premium selection dark chocolates", "Artisanal botanical soap bar", "Custom calligraphy note card", "Luxe velvet ribbon wrap"],
+      "ribbonLabel": "Mint Teal",
+      "imageAlt": "Medium black gift box opened with candle and chocolates",
+      "badge": "Best Seller"
+    },
+    "t3": {
+      "name": "The Prestige",
+      "tagline": "Uncompromising luxury, ready instantly",
+      "contents": ["Premium organic skincare duo", "Rare single-estate chocolate box", "Hand-crafted copper candle", "Handwritten heavy cardstock note", "Mulberry silk ribbon wrap", "Branded protective sleeve"],
+      "ribbonLabel": "Deep Teal",
+      "imageAlt": "Large luxury black gift box with skincare and candle inside"
+    },
+    "t4": {
+      "name": "Enterprise Custom",
+      "tagline": "Your corporate identity, fully curated",
+      "contents": ["Custom debossed logo packaging", "Brand-matched ribbon detailing", "Select 5 premium goods from catalog", "Bulk corporate greeting cards", "Dedicated drive-through lane scheduling"],
+      "ribbonLabel": "Brand Custom Color",
+      "imageAlt": "Stacked luxury custom branded corporate gift boxes",
+      "badge": "Corporate"
+    },
+    "t5": {
+      "name": "The Celebration",
+      "tagline": "Festive, fun, and ready to impress",
+      "contents": ["Biodegradable balloon bouquet", "Handcrafted birthday truffle collection", "Sparkling greeting card", "Metallic ribbon detailing"],
+      "ribbonLabel": "Electric Mint",
+      "imageAlt": "Festive mint-themed gift box with balloon accessories",
+      "badge": "Party"
+    },
+    "t6": {
+      "name": "Curator's Choice",
+      "tagline": "A weekly mystery of selected items",
+      "contents": ["Handpicked by our curator weekly", "Always features 5+ premium items", "Seasonal theme revealed at pickup", "Guaranteed value exceeds $80"],
+      "ribbonLabel": "Surprise Shade",
+      "imageAlt": "Sealed matte black mystery box with teal ribbon and query tag"
+    }
+  }
+}
